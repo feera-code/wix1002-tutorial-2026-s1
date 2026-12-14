@@ -72,7 +72,7 @@ d) ObjectOutputStream o = new ObjectOutputStream(new FileOutputStream("data.dat"
    o.writeChar('A');
    o.close();
 
-Question 4 
+Question 3 
 
 import java.io.*;
 import java.util.Scanner;
